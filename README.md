@@ -4,15 +4,16 @@ Functional Analyst on the Development & AI team at **UAI** (Buenos Aires) and Sy
 Engineering student. I build LLM-powered agents, teach Algebra and Calculus as a lab
 assistant, and research vision-based robotics at UAI's **CAETI** lab.
 
-Most of what's here runs in production with real users, not as a demo.
+Most of what's here was built for real users, not as a demo.
 
 ---
 
 ## Currently
 
 - **Analyzing and documenting** internal university systems — mapped 40+ satellite systems, documented 5 in depth
-- **Building** [AlgorIA](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI), an educational assistant in production, used by students every day
-- **Researching** computer vision and IoT at CAETI, with two papers accepted this year
+- **Building** [AlgorIA](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI), a math tutor adopted by more than six first-year course sections at UAI
+- **Automating** my own workflows with Claude Code skills connected through MCP to Gmail, Google Sheets and Chrome, with human approval before anything is sent
+- **Researching** computer vision and IoT at CAETI, with work presented at CACIC 2026 and CoNaIISI 2026
 - **Teaching** Algebra and Calculus to 40+ students
 - **Learning** systems architecture and scalable LLM pipelines
 
@@ -22,10 +23,11 @@ Most of what's here runs in production with real users, not as a demo.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**AlgorIA**](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI) | Educational assistant for Algebra and Calculus students at UAI. Scaffolds the solution instead of handing it over. **In production**, accepted into the UAITECH incubator | FastAPI · RAG · Anthropic SDK · DigitalOcean |
-| [**AURA**](https://github.com/AngeloVPerrotta/robot-ajedrecista-integracion-stockfish-y-python) | Chess-playing robot. Full pipeline: camera → board recognition → FEN → Stockfish → robotic arm. Basis for two conference papers | Python · OpenCV · YOLO11n · Stockfish · Flask |
+| [**AlgorIA**](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI) | Educational assistant for Algebra and Calculus students at UAI. Scaffolds the solution instead of handing it over. Adopted by 6+ first-year course sections, accepted into the UAITECH incubator | FastAPI · RAG · Anthropic SDK · DigitalOcean |
+| [**AURA**](https://github.com/AngeloVPerrotta/robot-ajedrecista-integracion-stockfish-y-python) | Chess-playing robot. Full pipeline: camera → board recognition → FEN → Stockfish → robotic arm. Basis for the CACIC 2026 paper | Python · OpenCV · YOLO11n · Stockfish · Flask |
 | [**PlantVision**](https://github.com/AngeloVPerrotta) | IoT environmental monitoring with ML anomaly detection and configurable alerts, end to end from sensor to dashboard | Arduino · FastAPI · SQLite · scikit-learn |
-| [**Paso**](https://paso.angeloperrotta.online) | Puzzle game that teaches programming logic without writing code | Godot |
+| [**Carbon Dig**](https://carbondig.com) | One-page site for a platform that measures software carbon footprint and cloud cost. Built with Claude Code. A+ on Website Carbon, 98 performance and 100 accessibility on PageSpeed | Astro · Cloudflare Pages · Claude Code |
+| [**Paso**](https://github.com/AngeloVPerrotta/Paso) | Puzzle game that teaches programming logic without writing code | Godot |
 | [**Vision Tracker**](https://github.com/AngeloVPerrotta/vision-tracker) | Real-time object tracking for the CAETI robotics lab | Python · OpenCV |
 | [**Control PaperOne**](https://github.com/AngeloVPerrotta/Control-PaperOne) | ESP32 firmware debugging and MQTT orchestration for multi-robot sequences | ESP32 · MQTT · Python |
 
@@ -33,10 +35,14 @@ Most of what's here runs in production with real users, not as a demo.
 
 ## Research
 
-Applied research at CAETI, UAI's robotics and AI lab.
+Applied research at CAETI, UAI's robotics and AI lab, plus work on AI in education and LLMs for requirements.
 
 - **Paradigms for chess board state recognition** — CACIC 2026
-- **Artificial intelligence in university learning: perception and use in academic activities** — JAIIO 2026
+- **Artificial intelligence in university learning: perception and use in academic activities** — 55 JAIIO, EST (poster)
+- **From AI use to cognitive delegation in university students** — CoNaIISI 2026
+- **Fiducial markers for visual positioning in non-holonomic robot soccer** — CoNaIISI 2026
+- **AlgorIA: a conversational algebra tutor that does not hand over the answer** — CIITI 2026 student competition
+- **Ambiguity detection in Spanish software requirements with LLMs** — CIITI 2026 student competition, special mention (group work)
 - **From the board to the algorithm** — CIITI
 
 ORCID: [0009-0002-5420-7878](https://orcid.org/0009-0002-5420-7878)
@@ -47,7 +53,7 @@ ORCID: [0009-0002-5420-7878](https://orcid.org/0009-0002-5420-7878)
 
 **Languages** — Python · JavaScript / Node.js · C# · SQL · C/C++
 
-**AI & Backend** — LLM orchestration (Anthropic, OpenAI, Llama 3.1 / Ollama) · RAG · prompt engineering · FastAPI · Flask · n8n
+**AI & Backend** — LLM orchestration (Anthropic, OpenAI, Llama 3.1 / Ollama) · RAG · prompt engineering · Claude Code (skills, MCP) · FastAPI · Flask · n8n
 
 **Vision & Robotics** — OpenCV · YOLO11 · scikit-learn · Arduino · ESP32 · MQTT · Raspberry Pi
 
@@ -61,7 +67,7 @@ ORCID: [0009-0002-5420-7878](https://orcid.org/0009-0002-5420-7878)
 
 Sites shipped end to end — scoping, build, deploy and client handover:
 
-[goldculturebsas.com](https://goldculturebsas.com/) · [culturaldebanfield.com.ar](https://culturaldebanfield.com.ar/) · [pixelixstudio.com.ar](https://pixelixstudio.com.ar/) · [angeloperrotta.online](https://angeloperrotta.online/)
+[goldculturebsas.com](https://goldculturebsas.com/) · [culturaldebanfield.com.ar](https://culturaldebanfield.com.ar/) · [pixelixstudio.com.ar](https://pixelixstudio.com.ar/) · [carbondig.com](https://carbondig.com/) · [angeloperrotta.com.ar](https://www.angeloperrotta.com.ar/)
 
 Also: integration audits on client systems (ERP data extraction, architecture assessment) and web development audits.
 
@@ -69,7 +75,8 @@ Also: integration audits on client systems (ERP data extraction, architecture as
 
 ## Previously
 
-**Botmaker** — AI Agent Developer. Conversational agents in production for LATAM brands.
+**Botmaker** — AI Agent Developer (Jan–Jun 2026). Conversational agents in production for LATAM brands.
+**Santex / xAcademy** — Workflow Automation Engineer. n8n workflows with LLM steps.
 **No Country** — AI Engineer, then Project Manager. Self-hosted NLP pipelines, led a cross-functional team.
 **TrainIT** — Functional Analyst, promoted to PM. Coordinated two teams of 10+.
 
@@ -84,7 +91,7 @@ Also: integration audits on client systems (ERP data extraction, architecture as
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/angelo-perrotta/) · [Portfolio](https://angeloperrotta.online/) · [Email](mailto:perrottangelo340@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/angelo-perrotta/) · [Portfolio](https://www.angeloperrotta.com.ar/) · [Email](mailto:perrottangelo340@gmail.com)
 
 <!--
 Widget de stats, opcional. Si lo querés, este es el que sí funciona hoy
