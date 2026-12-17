@@ -17,8 +17,9 @@ Most of what's here was built for real users, not as a demo.
 
 ## Currently
 
-- **Analyzing and documenting** internal university systems — mapped 40+ satellite systems, documented 5 in depth
-- **Building** [AlgorIA](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI), a math tutor adopted by more than six first-year course sections at UAI
+- **Analyzing and documenting** internal university systems with AI-assisted code and stored procedure analysis. Mapped 40+ satellite systems and documented 5 in depth
+- **Co-building** UAI's student support bot, already in use and answering questions on every area of a university with 30,000+ students. I mapped the questions, built the knowledge base, and designed and tested the flows
+- **Building** [AlgorIA](https://github.com/AngeloVPerrotta/Algoria), a math tutor adopted by more than six first-year course sections at UAI
 - **Shipping** [Commit Wrapped](https://commitwrapped.xyz), your year on GitHub told as a story, launched in December 2026 and open source
 - **Automating** my own workflows with Claude Code skills connected through MCP to Gmail, Google Sheets and Chrome, with human approval before anything is sent
 - **Researching** computer vision and IoT at CAETI, with work presented at CACIC 2026 and CoNaIISI 2026
@@ -31,10 +32,10 @@ Most of what's here was built for real users, not as a demo.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**AlgorIA**](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI) | Educational assistant for Algebra and Calculus students at UAI. Scaffolds the solution instead of handing it over. Adopted by 6+ first-year course sections, accepted into the UAITECH incubator | FastAPI · RAG · Anthropic SDK · DigitalOcean |
+| [**AlgorIA**](https://github.com/AngeloVPerrotta/Algoria) | Educational assistant for Algebra and Calculus students at UAI. Scaffolds the solution instead of handing it over. Adopted by 6+ first-year course sections, accepted into the UAITECH incubator | FastAPI · RAG · Anthropic SDK · DigitalOcean |
 | [**Commit Wrapped**](https://github.com/AngeloVPerrotta/commit-wrapped) | Your year on GitHub told as a shareable story, in Spanish and English. Optional GitHub login adds private activity as counts only. Runs entirely on Cloudflare's free plan. 68 Wrappeds generated in its first 3 days. [Live site](https://commitwrapped.xyz) | TypeScript · Hono · Cloudflare Workers · D1 |
 | [**AURA**](https://github.com/AngeloVPerrotta/robot-ajedrecista-integracion-stockfish-y-python) | Chess-playing robot. Full pipeline: camera → board recognition → FEN → Stockfish → robotic arm. Basis for the CACIC 2026 paper | Python · OpenCV · YOLO11n · Stockfish · Flask |
-| [**PlantVision**](https://github.com/AngeloVPerrotta) | IoT environmental monitoring with ML anomaly detection and configurable alerts, end to end from sensor to dashboard | Arduino · FastAPI · SQLite · scikit-learn |
+| [**PlantVision**](https://github.com/AngeloVPerrotta/dht11-monitor) | IoT environmental monitoring with ML anomaly detection and configurable alerts, end to end from sensor to dashboard | Arduino · FastAPI · SQLite · scikit-learn |
 | [**Carbon Dig**](https://carbondig.com) | One-page site for a platform that measures software carbon footprint and cloud cost. Built with Claude Code. A+ on Website Carbon, 98 performance and 100 accessibility on PageSpeed | Astro · Cloudflare Pages · Claude Code |
 | [**Paso**](https://github.com/AngeloVPerrotta/Paso) | Puzzle game that teaches programming logic without writing code | Godot |
 | [**Vision Tracker**](https://github.com/AngeloVPerrotta/vision-tracker) | Real-time object tracking for the CAETI robotics lab | Python · OpenCV |
@@ -74,20 +75,20 @@ ORCID: [0009-0002-5420-7878](https://orcid.org/0009-0002-5420-7878)
 
 ## Freelance
 
-Sites shipped end to end — scoping, build, deploy and client handover:
+Sites shipped end to end, from scoping and build to deploy and client handover.
 
 [goldculturebsas.com](https://goldculturebsas.com/) · [culturaldebanfield.com.ar](https://culturaldebanfield.com.ar/) · [pixelixstudio.com.ar](https://pixelixstudio.com.ar/) · [carbondig.com](https://carbondig.com/) · [angeloperrotta.com.ar](https://www.angeloperrotta.com.ar/)
 
-Also: integration audits on client systems (ERP data extraction, architecture assessment) and web development audits.
+Also social media for La Cultural de Banfield, with its own visual line and a steady publishing schedule, plus integration audits on client systems (ERP data extraction, architecture assessment) and web development audits.
 
 ---
 
 ## Previously
 
 **Botmaker** — AI Agent Developer (Jan–Jun 2026). Conversational agents in production for LATAM brands.
-**Santex / xAcademy** — Workflow Automation Engineer. n8n workflows with LLM steps.
-**No Country** — AI Engineer, then Project Manager. Self-hosted NLP pipelines, led a cross-functional team.
-**TrainIT** — Functional Analyst, promoted to PM. Coordinated two teams of 10+.
+**Santex / xAcademy** — QA (Oct–Dec 2025), then Workflow Automation Engineer (Jan–Apr 2026). n8n workflows with LLM steps.
+**No Country** — AI Engineer, then Project Manager (Mar–Jul 2026). Self-hosted NLP pipelines, led a cross-functional team.
+**TrainIT** — Functional Analyst, promoted to PM (Jun–Dec 2025). Coordinated two teams of 10+.
 
 ---
 
