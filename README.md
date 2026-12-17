@@ -6,12 +6,20 @@ assistant, and research vision-based robotics at UAI's **CAETI** lab.
 
 Most of what's here was built for real users, not as a demo.
 
+<a href="https://commitwrapped.xyz/en/u/AngeloVPerrotta">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://commitwrapped.xyz/card/AngeloVPerrotta.svg?theme=dark&lang=en">
+    <img alt="My 2026 on GitHub, by Commit Wrapped" src="https://commitwrapped.xyz/card/AngeloVPerrotta.svg?lang=en">
+  </picture>
+</a>
+
 ---
 
 ## Currently
 
 - **Analyzing and documenting** internal university systems — mapped 40+ satellite systems, documented 5 in depth
 - **Building** [AlgorIA](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI), a math tutor adopted by more than six first-year course sections at UAI
+- **Shipping** [Commit Wrapped](https://commitwrapped.xyz), your year on GitHub told as a story, launched in December 2026 and open source
 - **Automating** my own workflows with Claude Code skills connected through MCP to Gmail, Google Sheets and Chrome, with human approval before anything is sent
 - **Researching** computer vision and IoT at CAETI, with work presented at CACIC 2026 and CoNaIISI 2026
 - **Teaching** Algebra and Calculus to 40+ students
@@ -24,6 +32,7 @@ Most of what's here was built for real users, not as a demo.
 | Project | What it does | Stack |
 |---|---|---|
 | [**AlgorIA**](https://github.com/AngeloVPerrotta/Chatbot-educativo-de-lgebra-con-IA---UAI) | Educational assistant for Algebra and Calculus students at UAI. Scaffolds the solution instead of handing it over. Adopted by 6+ first-year course sections, accepted into the UAITECH incubator | FastAPI · RAG · Anthropic SDK · DigitalOcean |
+| [**Commit Wrapped**](https://github.com/AngeloVPerrotta/commit-wrapped) | Your year on GitHub told as a shareable story, in Spanish and English. Optional GitHub login adds private activity as counts only. Runs entirely on Cloudflare's free plan. 68 Wrappeds generated in its first 3 days. [Live site](https://commitwrapped.xyz) | TypeScript · Hono · Cloudflare Workers · D1 |
 | [**AURA**](https://github.com/AngeloVPerrotta/robot-ajedrecista-integracion-stockfish-y-python) | Chess-playing robot. Full pipeline: camera → board recognition → FEN → Stockfish → robotic arm. Basis for the CACIC 2026 paper | Python · OpenCV · YOLO11n · Stockfish · Flask |
 | [**PlantVision**](https://github.com/AngeloVPerrotta) | IoT environmental monitoring with ML anomaly detection and configurable alerts, end to end from sensor to dashboard | Arduino · FastAPI · SQLite · scikit-learn |
 | [**Carbon Dig**](https://carbondig.com) | One-page site for a platform that measures software carbon footprint and cloud cost. Built with Claude Code. A+ on Website Carbon, 98 performance and 100 accessibility on PageSpeed | Astro · Cloudflare Pages · Claude Code |
@@ -51,13 +60,13 @@ ORCID: [0009-0002-5420-7878](https://orcid.org/0009-0002-5420-7878)
 
 ## Stack
 
-**Languages** — Python · JavaScript / Node.js · C# · SQL · C/C++
+**Languages** — Python · TypeScript / JavaScript / Node.js · C# · SQL · C/C++
 
 **AI & Backend** — LLM orchestration (Anthropic, OpenAI, Llama 3.1 / Ollama) · RAG · prompt engineering · Claude Code (skills, MCP) · FastAPI · Flask · n8n
 
 **Vision & Robotics** — OpenCV · YOLO11 · scikit-learn · Arduino · ESP32 · MQTT · Raspberry Pi
 
-**Data & Infra** — PostgreSQL · SQLite · Supabase · Docker · Git · DigitalOcean · Linux
+**Data & Infra** — PostgreSQL · SQLite · Supabase · Docker · Git · DigitalOcean · Cloudflare (Workers, D1, Pages) · Linux
 
 **Analysis** — requirements elicitation · user stories · UML · BPMN · ER modeling · Scrum · Jira
 
